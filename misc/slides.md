@@ -16,4 +16,9 @@ hideInToc: true
 
 Subheader
 
-Content
+<div class="flex">
+  <ul class="w-full">
+    <li>List item</li>
+  </ul>
+  <img src="/img_src.png" class="h-96" alt="An image"/>
+</div>
