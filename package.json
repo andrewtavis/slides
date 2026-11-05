@@ -14,6 +14,7 @@
   },
   "workspaces": [
     "left_wing_federalism",
+    "misc",
     "oss_maintenance_and_community_building",
     "oss_participation"
   ],

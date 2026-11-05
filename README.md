@@ -20,6 +20,8 @@ This project is maintained at [codeberg.org/andrewtavis/slides](https://codeberg
 
 - [Left-wing Federalism](https://codeberg.org/andrewtavis/slides/src/branch/main/left_wing_federalism)
   - Worker Power, Dissolved Borders and the End of Nationalism
+- [Misc](https://codeberg.org/andrewtavis/slides/src/branch/main/misc)
+  - A template for one-off slides
 - [OSS Maintenance and Community Building](https://codeberg.org/andrewtavis/slides/src/branch/main/oss_maintenance_and_community_building)
   - My experiences building engaged and fun communities around open-source projects
 - [Open Source Software Participation](https://codeberg.org/andrewtavis/slides/src/branch/main/oss_participation)
