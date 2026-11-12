@@ -31,7 +31,7 @@ Hopeful takeaways
   - Shared identities and political protections (not just agreements)
   - Has to come from below (grassroots)
   - Delegation of power and free association are necessary
-- Politicizing and co-opting institutions (Übernehmen)
+- Politicizing and co-opting institutions (Unterwandern)
 
 <div id="progress" class="w-1/23"/>
 
