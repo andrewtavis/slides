@@ -52,20 +52,28 @@ cd slides
 
 corepack enable
 yarn install
+```
 
-# Alternatively:
+Alternatively you could install via `npm` or `pnpm`:
+
+```bash
 npm install
+# or
 pnpm install
 ```
 
-Build and open your slides of choice by navigating to its directory, linking it to the shared dependencies and executing the `run dev` command:
+Build and open your slides of choice by navigating to its directory and executing the `run dev` command:
 
 ```bash
 cd SLIDES_OF_CHOICE
 yarn run dev
+```
 
-# Alternatively:
+Alternatively run the slides via `npm` or `pnpm`:
+
+```bash
 npm run dev
+# or
 pnpm run dev
 ```
 
