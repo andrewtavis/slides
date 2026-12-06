@@ -2,4 +2,4 @@
 
 ### A decision making framework
 
-[Slidev](https://sli.dev/) content for the miscellaneous slides. See the [main slides project readme](../README.md) for setup instructions.
+[Slidev](https://sli.dev/) content for the Effect Levels presentation. See the [main slides project readme](../README.md) for setup instructions.
