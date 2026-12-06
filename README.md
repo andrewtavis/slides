@@ -18,6 +18,8 @@ This project is maintained at [codeberg.org/andrewtavis/slides](https://codeberg
 
 ## Contents
 
+- [Effect Levels](https://codeberg.org/andrewtavis/slides/src/branch/main/effect_levels)
+  - A decision making framework
 - [Left-wing Federalism](https://codeberg.org/andrewtavis/slides/src/branch/main/left_wing_federalism)
   - Worker Power, Dissolved Borders and the End of Nationalism
 - [Misc](https://codeberg.org/andrewtavis/slides/src/branch/main/misc)
