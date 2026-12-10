@@ -17,7 +17,7 @@ hideInToc: true
 
 #### Worker Power, Dissolved Borders and the End of Nationalism
 
-Andrew McAllister (Andy, @andrewtavis)
+Andrew McAllister (@andrewtavis)
 
 ---
 
