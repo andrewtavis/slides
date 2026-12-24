@@ -33,7 +33,7 @@ hide: false
 
 # About me
 
-## Andrew / Andy (@andrewtavis)
+## Andrew (@andrewtavis)
 
 - Data Analyst focussed on Wikidata and other Linked Open Data products at Wikimedia Deutschland
 - An initiator and maintainer of a few open-source communities
@@ -162,7 +162,7 @@ hide: false
 
 - Issues and projects searchable on websites (sometimes sent via email)
 
-- Examples: [First Contributions](https://firstcontributions.github.io/), [Up For Grabs](https://up-for-grabs.net/#/), [CodeTriage](https://www.codetriage.com/)
+- Examples: [First Contributions](https://firstcontributions.github.io/), [Up For Grabs](https://up-for-grabs.net/#/), [CodeTriage](https://www.codetriage.com/), etc (ex: [Wikimedia New Developers](https://www.mediawiki.org/wiki/New_Developers))
 
 - Seasonal contribution events like [Hacktoberfest 🎃](https://hacktoberfest.com/) and [24 Pull Requests 🎁](https://24pullrequests.com/)
 

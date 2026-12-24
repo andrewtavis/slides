@@ -33,7 +33,7 @@ hide: false
 
 # About me
 
-## Andrew / Andy (@andrewtavis)
+## Andrew (@andrewtavis)
 
 - Data Analyst focussed on Wikidata and other Linked Open Data products at Wikimedia Deutschland
 - An initiator and maintainer of a few open-source communities
@@ -129,7 +129,7 @@ hideInToc: true
 ## Issue aggregators
 
 - Issues and projects searchable on websites (sometimes sent via email)
-- [First Contributions](https://firstcontributions.github.io/), [Up For Grabs](https://up-for-grabs.net/#/), [CodeTriage](https://www.codetriage.com/)
+- [First Contributions](https://firstcontributions.github.io/), [Up For Grabs](https://up-for-grabs.net/#/), [CodeTriage](https://www.codetriage.com/), etc (ex: [Wikimedia New Developers](https://www.mediawiki.org/wiki/New_Developers))
   - Label issues `good-first-issue` and/or `help-wanted`
 - Seasonal contribution events like [Hacktoberfest 🎃](https://hacktoberfest.com/) and [24 Pull Requests 🎁](https://24pullrequests.com/)
 
@@ -175,10 +175,10 @@ hideInToc: true
 
 - Mentorship and working towards internships (Outreachy, GSoC, LFX)
   - They need to earn the internship over new applicants (can review other contributions)
+  - Goal: Mentee -> Maintainer -> Mentor (strong potential mentees can also recruit mentors)
 
 ## All community members
 
-- Check that their Git email matches their account on first PR to make sure they get contributions
 - CV (resume), cover letter and application checks
 - Job recommendations and connecting them to your network
 - Let their interests drive their contributions (especially if you're not paying them)
@@ -272,7 +272,7 @@ Here's the recap for Saturday's dev sync 🧑‍💻♻️
 
 - Communicate in a culturally sensitive, positive way and include the community ("we" instead of "I")
 - Check in if there's been no activity on a task and say "Hope all's well!"
-- [Conventional Comments](https://conventionalcomments.org/): `<label> [decorations]: <subject>\n[discussion]` (praise, nitpick, etc)
+- [Conventional Comments](https://conventionalcomments.org/): `<label> [decorations]: <comment>` (praise, nitpick, question, blocking, etc)
 - Flag elements of contributions that reduce their quality (NVC: don't assume - situation, behavior, impact)
 - Don't "lgtm": Contextualize the contribution, thank them and say you're looking forward to the next time!
 - Enjoy the friendships you'll make ❤️
