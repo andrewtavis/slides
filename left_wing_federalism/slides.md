@@ -121,7 +121,7 @@ Started with an economic focus. Is exploitive. Engage and co-opt! (June 2029 �
 
 Times are tough
 
-- The 1.5°C and 2°C goals to avert worst of the climate crisis will not be met
+- Climate crisis: Extreme weather; mass displacement; food and water insecurity
 
 - AI, the far right and lots of interwoven, speculative funding reduce worker agency (✊🪧)
 
@@ -400,8 +400,8 @@ Ideally regionally, but if all else fails ...
    <img src="/power_frameworks/power_framework_10_federations_free_association.svg" class="h-72 pr-32" alt="Power Framework 10 - Federations Free Association"/>
 </div>
 
-- 🛑 Authoritarianism: Dissociate and join another (also for better institutions)
-- What can federations learn from one another?
+- 🛑 Authoritarianism: Dissociate and join another
+- Also for better institutions. What can federations learn from one another?
 
 <div id="progress" class="w-20/23"/>
 
