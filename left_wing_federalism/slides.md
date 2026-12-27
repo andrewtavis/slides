@@ -43,10 +43,10 @@ No rule doesn't mean chaos
 
 <div class="flex space-x-12">
    <div class="-mt-2">
+      <p>English Wikipedia: Anarchy</p>
       <p>Anarchy is a form of society without rulers. As a type of stateless society, it is commonly contrasted with states, which are polities that claim a monopoly on violence over a permanent territory.</p>
       <p>[... "state of nature" ...]</p>
       <p>By the late 18th century, some philosophers began to speak in defence of anarchy, seeing it as a preferable alternative to existing forms of tyranny. This lay the foundations for the development of <u>anarchism</u>, which advocates for the creation of anarchy through decentralisation and <u>federalism</u>.</p>
-      <p>English Wikipedia: Anarchy</p>
       <p><strong>Rather: No rulers means agency.</strong></p>
    </div>
    <div class="w-full">
@@ -401,7 +401,7 @@ Ideally regionally, but if all else fails ...
 </div>
 
 - 🛑 Authoritarianism: Dissociate and join another (also for better institutions)
-- Let's talk Canadian affiliate EU membership
+- What can federations learn from one another?
 
 <div id="progress" class="w-20/23"/>
 
