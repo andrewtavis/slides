@@ -91,7 +91,7 @@ Two schools
 
 # History of the European Union
 
-From a US-American
+Started with an economic focus. Is exploitive. Engage and co-opt!
 
 <div class="flex py-4 space-x-24">
    <ul>
@@ -110,8 +110,6 @@ From a US-American
 </div>
 
 <br>
-
-Started with an economic focus. Is exploitive. Engage and co-opt! (June 2029 🇪🇺🗳️)
 
 <div id="progress" class="w-4/23"/>
 
@@ -239,7 +237,7 @@ Worker power (in abstraction)
 
 - Federations: The political and economic unions of nations (no set hierarchies in association)
 - With <u>parliament</u> and <u>court</u> (degree of centralization, ex. EU)
-- Common citizenship (🤝), legal protections (labor, fair trial, against discrimination, democracy)
+- Common citizenship (🤝), legal protections (labor, fair trial, democracy, against discrimination)
 
 <div id="progress" class="w-11/23"/>
 
@@ -259,13 +257,13 @@ If you can't abolish, dissolve; if already dissolved, abolish
             <li>People, not just goods and services</li>
          </ul>
       </li>
+      <li>Political and economic regions are a huge step for regions <u>outside Europe</u></li>
       <li>
          The goal here is <u>not</u> drawing lines for others
          <ul>
             <li>Voluntary, democratic association and dissociation</li>
          </ul>
       </li>
-      <li>Huge step for regions <u>outside Europe</u></li>
    </ul>
 </div>
 
@@ -459,16 +457,16 @@ Not something we should do, with examples I don't like
 
 # Benefits of a Federalized World
 
-A few examples
+A few examples of many
 
 - Nations are still able to collaborate as regions and cities do today
 - Participation in federation economies entails agreeing to their laws (not agreements)
-- Federations coordinate to ban harmful chemicals and pesticides
-  - Capital can't offshore production in the face of worker organization
 - Every new democratic federation ...
   - restricts extraction by capital
-  - capital is less able to undermine democracy
+  - capital is less able to undermine democracies
   - workers get rights, equity and can more easily act in solidarity
+- Federations coordinate to ban harmful chemicals and pesticides
+  - Capital can't offshore production in the face of worker organization
 - More coordinated action against the climate crisis and solidarity with those affected (🤝❤️)
 
 <div id="progress" class="w-23/23"/>
