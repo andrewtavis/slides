@@ -479,6 +479,8 @@ class: text-center
 
 ## Workers of the world, federate!
 
+#### Organize. Unionize. Create federations.
+
 <b></b>
 
 <div class="absolute flex-col right-1 bottom-0 items-center space-y-0">
