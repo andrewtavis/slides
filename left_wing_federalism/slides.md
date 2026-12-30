@@ -29,9 +29,10 @@ Hopeful takeaways
   - Consider adding (anarcho)federalism to yours
 - Levels of government above nations are opportunities
   - Shared identities and political protections (not just agreements)
-  - Has to come from below (grassroots)
+  - Has to come from below (grassroots engagement)
   - Delegation of power and free association are necessary
-- Politicizing and co-opting institutions (Unterwandern)
+- Value of politicizing and co-opting institutions
+- Mid term strategies for left-wing end games
 
 <div id="progress" class="w-1/23"/>
 
@@ -45,7 +46,7 @@ No rule doesn't mean chaos
    <div class="-mt-2">
       <p>English Wikipedia: Anarchy</p>
       <p>Anarchy is a form of society without rulers. As a type of stateless society, it is commonly contrasted with states, which are polities that claim a monopoly on violence over a permanent territory.</p>
-      <p>[... "state of nature" ...]</p>
+      <p>[...]</p>
       <p>By the late 18th century, some philosophers began to speak in defence of anarchy, seeing it as a preferable alternative to existing forms of tyranny. This lay the foundations for the development of <u>anarchism</u>, which advocates for the creation of anarchy through decentralisation and <u>federalism</u>.</p>
       <p><strong>Rather: No rulers means agency.</strong></p>
    </div>
@@ -257,7 +258,7 @@ If you can't abolish, dissolve; if already dissolved, abolish
             <li>People, not just goods and services</li>
          </ul>
       </li>
-      <li>Political and economic regions are a huge step for regions <u>outside Europe</u></li>
+      <li>Political regions are a huge interim step for regions <u>outside Europe</u></li>
       <li>
          The goal here is <u>not</u> drawing lines for others
          <ul>
@@ -384,7 +385,7 @@ National supremacy wins out
 </div>
 
 - Nations that can leverage international institutions will control federations
-- Considering goal, reconsider internationalism (specifically financial institutions)
+- Considering goal, reconsider international institutions (specifically financial)
 
 <div id="progress" class="w-19/23"/>
 
@@ -476,9 +477,7 @@ layout: cover
 class: text-center
 ---
 
-# Left-wing Federalism
-
-#### Worker Power, Dissolved Borders and the End of Nationalism
+## Workers of the world, federate!
 
 <b></b>
 
