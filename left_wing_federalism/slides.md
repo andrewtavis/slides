@@ -31,10 +31,37 @@ Hopeful takeaways
   - Shared identities and political protections (not just agreements)
   - Has to come from below (grassroots engagement)
   - Delegation of power and free association are necessary
-- Value of politicizing and co-opting institutions
-- Mid term strategies for left-wing end games
+- The value of politicizing and co-opting institutions
+- Intermediate achievements for left-wing end games
 
 <div id="progress" class="w-1/23"/>
+
+---
+
+# History of the European Union
+
+Started with an economic focus. Is exploitive. Engage and co-opt!
+
+<div class="flex py-4 space-x-24">
+   <ul>
+      <li>1951 - 52: Paris → ECSC (early EC, EP, CotEU, ECJ)</li>
+      <li>1957: Rome / Euratom → EEC / EAEC</li>
+      <li>1992 - 93 / 97: Maastricht → EU / Amsterdam</li>
+      <li>2016 / 2019: Frontex empowered / standing force</li>
+      <li>2018: General Data Protection Regulation</li>
+      <li>2018: ECJ supports Polish Supreme Court judges</li>
+      <li>2025: European Accessibility Act</li>
+      <li>2026: Right to Repair</li>
+   </ul>
+   <div class="flex-col space-y-2">
+      <img src="/flags_and_logos/flag_of_ecsc_original.svg" class="h-32" alt="Flag of the ECSC"/>
+      <img src="/flags_and_logos/flag_of_europe.svg" class="h-32" alt="Flag of the EU"/>
+   </div>
+</div>
+
+<br>
+
+<div id="progress" class="w-2/23"/>
 
 ---
 
@@ -48,14 +75,13 @@ No rule doesn't mean chaos
       <p>Anarchy is a form of society without rulers. As a type of stateless society, it is commonly contrasted with states, which are polities that claim a monopoly on violence over a permanent territory.</p>
       <p>[...]</p>
       <p>By the late 18th century, some philosophers began to speak in defence of anarchy, seeing it as a preferable alternative to existing forms of tyranny. This lay the foundations for the development of <u>anarchism</u>, which advocates for the creation of anarchy through decentralisation and <u>federalism</u>.</p>
-      <p><strong>Rather: No rulers means agency.</strong></p>
    </div>
    <div class="w-full">
       <img src="/graphics/anarchy_symbol.svg" class="h-52" alt="Anarchy Symbol"/>
    </div>
 </div>
 
-<div id="progress" class="w-2/23"/>
+<div id="progress" class="w-3/23"/>
 
 ---
 
@@ -86,32 +112,6 @@ Two schools
    </div>
 </div>
 
-<div id="progress" class="w-3/23"/>
-
----
-
-# History of the European Union
-
-Started with an economic focus. Is exploitive. Engage and co-opt!
-
-<div class="flex py-4 space-x-24">
-   <ul>
-      <li>1951 - 52: Paris → ECSC (early EC, EP, CotEU, ECJ)</li>
-      <li>1957: Rome / Euratom → EEC / EAEC</li>
-      <li>1992 - 93 / 97: Maastricht → EU / Amsterdam</li>
-      <li>2018: General Data Protection Regulation</li>
-      <li>2018: ECJ supports Polish Supreme Court judges</li>
-      <li>2025: European Accessibility Act</li>
-      <li>2026: Right to Repair</li>
-   </ul>
-   <div class="flex-col space-y-2">
-      <img src="/flags_and_logos/flag_of_ecsc_original.svg" class="h-32" alt="Flag of the ECSC"/>
-      <img src="/flags_and_logos/flag_of_europe.svg" class="h-32" alt="Flag of the EU"/>
-   </div>
-</div>
-
-<br>
-
 <div id="progress" class="w-4/23"/>
 
 ---
@@ -124,7 +124,7 @@ Times are tough
 
 - AI, the far right and lots of interwoven, speculative funding reduce worker agency (✊🪧)
 
-- Internationalism litmus test
+- Inter-nationalism
   - World Health Organization: De-funded by the US
   - IMF, World Bank, WTO, OECD, G7, etc: Imperialism and extractivism
 
@@ -204,7 +204,7 @@ What the textbooks say
    <img src="/power_frameworks/power_framework_3_textbook_globalization_and_internationalism.svg" class="h-64 pr-28" alt="Power Framework 3 - Globalization and Internationalism"/>
 </div>
 
-- Part of capital can now move across national borders
+- Part of capital (1%) can now move across national borders
 - "Competition! Innovation! Low prices!" 🤦‍♂️
 - "Nations collaborate in support of people all over the world ✨" 🤨
 
@@ -238,7 +238,7 @@ Worker power (in abstraction)
 
 - Federations: The political and economic unions of nations (no set hierarchies in association)
 - With <u>parliament</u> and <u>court</u> (degree of centralization, ex. EU)
-- Common citizenship (🤝), legal protections (labor, fair trial, democracy, against discrimination)
+- Shared citizenship (🤝) and legal protections (labor, fair trial, democracy, against discrimination)
 
 <div id="progress" class="w-11/23"/>
 
@@ -258,7 +258,7 @@ If you can't abolish, dissolve; if already dissolved, abolish
             <li>People, not just goods and services</li>
          </ul>
       </li>
-      <li>Political regions are a huge interim step for regions <u>outside Europe</u></li>
+      <li>Political regions a huge <u>intermediate achievement</u> for those outside Europe</li>
       <li>
          The goal here is <u>not</u> drawing lines for others
          <ul>
@@ -356,7 +356,7 @@ Could be a good thing (in abstraction)
 
 ---
 
-# International Institutions
+# Inter-national Institutions
 
 ... are enabling national supremacy
 
@@ -416,7 +416,7 @@ Imperial powers disadvantaged
 
 - Global South <u>takes</u> right to collective bargaining (ex. 2014 Malabo Protocols: AC; AUA → PAP)
 - Are we consumers, or are we workers?
-- 🛑 Authoritarianism: Financial institutions between federations, not nations (IMF, Wold Bank ❌)
+- 🛑 Authoritarianism: Institutions between federations, not nations (IMF, Wold Bank ❌)
 
 <div id="progress" class="w-21/23"/>
 
@@ -431,7 +431,7 @@ The end of nationalism
 </div>
 
 - Devolution of political power determined by democracies (🤝)
-- Dissolved borders, dramatically reduced extraction by capital, a more equitable world
+- Dissolved borders, dramatically reduced extraction by capital, eventually a more equitable world
 - Federations as the <u>highest</u> political vehicles of humanity (above is a single point of failure)
 
 <div id="progress" class="w-22/23"/>
@@ -466,7 +466,7 @@ A few examples of many
   - restricts extraction by capital
   - capital is less able to undermine democracies
   - workers get rights, equity and can more easily act in solidarity
-- Federations coordinate to ban harmful chemicals and pesticides
+- Federations coordinate to ban harmful chemicals, pesticides and work practices
   - Capital can't offshore production in the face of worker organization
 - More coordinated action against the climate crisis and solidarity with those affected (🤝❤️)
 
@@ -479,9 +479,9 @@ class: text-center
 
 ## Workers of the world, federate!
 
-#### Organize. Unionize. Create federations.
+<br>
 
-<b></b>
+#### Organize. Unionize. Create federations.
 
 <div class="absolute flex-col right-1 bottom-0 items-center space-y-0">
   <img src="/left_wing_federalism_qr_code.png" class="h-24" alt="QR code to a markdown file for the slides"/>
