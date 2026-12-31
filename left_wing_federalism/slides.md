@@ -415,7 +415,7 @@ Imperial powers disadvantaged
 </div>
 
 - Global South <u>takes</u> right to collective bargaining (ex. 2014 Malabo Protocols: AC; AUA → PAP)
-- Are we consumers, or are we workers?
+- Are we consumers, or are we workers? ("improper tactics", "our regional allies", "EU interests")
 - 🛑 Authoritarianism: Institutions between federations, not nations (IMF, Wold Bank ❌)
 
 <div id="progress" class="w-21/23"/>
