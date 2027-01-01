@@ -32,7 +32,7 @@ Hopeful takeaways
   - Has to come from below (grassroots engagement)
   - Delegation of power and free association are necessary
 - The value of politicizing and co-opting institutions
-- Intermediate achievements for left-wing end games
+- Intermediate strategies for left-wing futures
 
 <div id="progress" class="w-1/23"/>
 
@@ -40,14 +40,14 @@ Hopeful takeaways
 
 # History of the European Union
 
-Started with an economic focus. Is exploitive. Engage and co-opt!
+Started with an economic focus. Is exploitive. Engage. Co-opt.
 
 <div class="flex py-4 space-x-24">
    <ul>
       <li>1951 - 52: Paris → ECSC (early EC, EP, CotEU, ECJ)</li>
       <li>1957: Rome / Euratom → EEC / EAEC</li>
       <li>1992 - 93 / 97: Maastricht → EU / Amsterdam</li>
-      <li>2016 / 2019: Frontex empowered / standing force</li>
+      <li>2016 / 2019: Frontex empowered / standing force 👎</li>
       <li>2018: General Data Protection Regulation</li>
       <li>2018: ECJ supports Polish Supreme Court judges</li>
       <li>2025: European Accessibility Act</li>
@@ -91,7 +91,7 @@ Two schools
 
 <div class="flex space-x-16">
    <div>
-      <p class="text-3xl">Republican (👑❌) Federalism</p>
+      <p class="text-3xl">Republican Federalism 👑❌</p>
       <ul>
          <li>Strong central government</li>
          <li class="pt-4">Reserved force</li>
@@ -122,7 +122,7 @@ Times are tough
 
 - Climate crisis: Extreme weather; mass displacement; food and water insecurity
 
-- AI, the far right and lots of interwoven, speculative funding reduce worker agency (✊🪧)
+- AI, the far right and lots of interwoven, speculative funding reduce worker agency ✊🪧
 
 - Inter-nationalism
   - World Health Organization: De-funded by the US
@@ -234,9 +234,9 @@ Worker power (in abstraction)
    <img src="/power_frameworks/power_framework_5_democratic_federation_abstraction.svg" class="h-64 pr-32" alt="Power Framework 5 - Democratic Federation Abstraction"/>
 </div>
 
-- Federations: The political and economic unions of nations (no set hierarchies in association)
-- With <u>parliament</u> and <u>court</u> (degree of centralization, ex. EU)
-- Shared citizenship and legal protections (labor, fair trial, democracy, against discrimination)
+- Federations: The political and economic unions of nations
+- With <u>parliament</u> and <u>court</u> (degree of centralization, ex. EU, no set hierarchies in association)
+- Shared citizenship 🤝 and legal protections (labor, fair trial, democracy, against discrimination)
 
 <div id="progress" class="w-11/23"/>
 
@@ -256,17 +256,17 @@ If you can't abolish, dissolve; if already dissolved, abolish
             <li>People, not just goods and services</li>
          </ul>
       </li>
-      <li>Political regions a huge <u>intermediate achievement</u> for the Global South</li>
       <li>
          The goal here is <u>not</u> drawing lines for others
          <ul>
             <li>Voluntary, democratic association and dissociation</li>
          </ul>
       </li>
+      <li>Political regions as <u>intermediate strategies</u> for the Global South</li>
    </ul>
 </div>
 
-<img src="/graphics/dissolved_borders.svg" class="h-4/5 absolute top-16 right-24" alt="Dissolved Borders Image"/>
+<img src="/graphics/dissolved_borders.svg" class="h-7/10 absolute top-16 right-24" alt="Dissolved Borders Image"/>
 
 <div id="progress" class="w-12/23"/>
 
@@ -280,7 +280,7 @@ What we're trying to avoid
    <img src="/power_frameworks/power_framework_6_authoritarian_federation.svg" class="h-64 pr-32" alt="Power Framework 6 - Authoritarian Federation"/>
 </div>
 
-- Influence of capital is too strong, protections decline, political control
+- Capital too strong; protections decline; political control of activists, journalists, unions, etc
 - 🛑 Authoritarianism: No standing, centralized police or military (Frontex, Europol, EU army ...)
 - 🛑 Authoritarianism: Free association and dissociation
 
@@ -414,7 +414,7 @@ Imperial powers disadvantaged
 
 - Global South <u>takes</u> right to collective bargaining (ex. 2014 Malabo Protocols: AC; AUA → PAP)
 - Are we consumers, or are we workers? ("improper tactics", "allies in the region", "EU interests")
-- 🛑 Authoritarianism: Institutions between federations, not nations (IMF, Wold Bank ❌)
+- 🛑 Authoritarianism: Institutions between federations, not nations (IMF ❌, Wold Bank ❌)
 
 <div id="progress" class="w-21/23"/>
 
