@@ -143,15 +143,13 @@ class: text-center
 
 #### Diagrams of how our world works and could work
 
-Also a bit of a roller coaster 🎢
-
 <div id="progress" class="w-6/23"/>
 
 ---
 
 # Power Framework 1: A Single Nation
 
-And framework rules
+And framework rules part 1/2
 
 <div class="flex py-6 space-x-14">
    <ul>
@@ -180,7 +178,7 @@ And framework rules
 
 # Power Framework 2: Separate Nations
 
-And rules continued
+And framework rules part 2/2
 
 <div class="flex py-6 space-x-10">
    <ul>
@@ -238,7 +236,7 @@ Worker power (in abstraction)
 
 - Federations: The political and economic unions of nations (no set hierarchies in association)
 - With <u>parliament</u> and <u>court</u> (degree of centralization, ex. EU)
-- Shared citizenship (🤝) and legal protections (labor, fair trial, democracy, against discrimination)
+- Shared citizenship and legal protections (labor, fair trial, democracy, against discrimination)
 
 <div id="progress" class="w-11/23"/>
 
@@ -258,7 +256,7 @@ If you can't abolish, dissolve; if already dissolved, abolish
             <li>People, not just goods and services</li>
          </ul>
       </li>
-      <li>Political regions a huge <u>intermediate achievement</u> for those outside Europe</li>
+      <li>Political regions a huge <u>intermediate achievement</u> for the Global South</li>
       <li>
          The goal here is <u>not</u> drawing lines for others
          <ul>
@@ -283,7 +281,7 @@ What we're trying to avoid
 </div>
 
 - Influence of capital is too strong, protections decline, political control
-- 🛑 Authoritarianism: No standing, centralized police or military
+- 🛑 Authoritarianism: No standing, centralized police or military (Frontex, Europol, EU army ...)
 - 🛑 Authoritarianism: Free association and dissociation
 
 <div id="progress" class="w-13/23"/>
@@ -305,7 +303,7 @@ A Comparison
 
 - Authoritarian federation: Can still collaborate to get to democracy
 - 🛑 Authoritarianism: Devolution of power to nations and levels below (grassroots)
-- 🛑 Authoritarianism: Recall delegated power (no mandates)
+- 🛑 Authoritarianism: Recall delegated power at all levels (no mandates)
 
 <div id="progress" class="w-14/23"/>
 
@@ -385,7 +383,7 @@ National supremacy wins out
 </div>
 
 - Nations that can leverage international institutions will control federations
-- Considering goal, reconsider international institutions (specifically financial)
+- Considering goal, reconsider international institutions (specifically judicial and financial)
 
 <div id="progress" class="w-19/23"/>
 
@@ -415,7 +413,7 @@ Imperial powers disadvantaged
 </div>
 
 - Global South <u>takes</u> right to collective bargaining (ex. 2014 Malabo Protocols: AC; AUA → PAP)
-- Are we consumers, or are we workers? ("improper tactics", "our regional allies", "EU interests")
+- Are we consumers, or are we workers? ("improper tactics", "allies in the region", "EU interests")
 - 🛑 Authoritarianism: Institutions between federations, not nations (IMF, Wold Bank ❌)
 
 <div id="progress" class="w-21/23"/>
@@ -430,7 +428,7 @@ The end of nationalism
    <img src="/power_frameworks/power_framework_12_federalized_world.svg" class="h-72" alt="Power Framework 12 - Federalized World"/>
 </div>
 
-- Devolution of political power determined by democracies (🤝)
+- Devolution of political power at all levels determined by democracies
 - Dissolved borders, dramatically reduced extraction by capital, eventually a more equitable world
 - Federations as the <u>highest</u> political vehicles of humanity (above is a single point of failure)
 
@@ -458,17 +456,17 @@ Not something we should do, with examples I don't like
 
 # Benefits of a Federalized World
 
-A few examples of many
+A few examples
 
 - Nations are still able to collaborate as regions and cities do today
 - Participation in federation economies entails agreeing to their laws (not agreements)
 - Every new democratic federation ...
   - restricts extraction by capital
   - capital is less able to undermine democracies
-  - workers get rights, equity and can more easily act in solidarity
+  - workers get rights, equity and can act as a unified front
 - Federations coordinate to ban harmful chemicals, pesticides and work practices
   - Capital can't offshore production in the face of worker organization
-- More coordinated action against the climate crisis and solidarity with those affected (🤝❤️)
+- More coordinated action against the climate crisis and solidarity with those affected ❤️
 
 <div id="progress" class="w-23/23"/>
 
