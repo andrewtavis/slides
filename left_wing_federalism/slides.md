@@ -280,7 +280,7 @@ What we're trying to avoid
    <img src="/power_frameworks/power_framework_6_authoritarian_federation.svg" class="h-64 pr-32" alt="Power Framework 6 - Authoritarian Federation"/>
 </div>
 
-- Capital too strong; protections decline; political control of activists, journalists, unions, etc
+- Capital (1%) too strong; protections decline; political control of activists, journalists, unions, etc
 - 🛑 Authoritarianism: No standing, centralized police or military (Frontex, Europol, EU army ...)
 - 🛑 Authoritarianism: Free association and dissociation
 
@@ -303,7 +303,7 @@ A Comparison
 
 - Authoritarian federation: Can still collaborate to get to democracy
 - 🛑 Authoritarianism: Devolution of power to nations and levels below (grassroots)
-- 🛑 Authoritarianism: Recall delegated power at all levels (no mandates)
+- 🛑 Authoritarianism: Recall delegated power (at all levels, no mandates)
 
 <div id="progress" class="w-14/23"/>
 
@@ -332,7 +332,7 @@ Capital has the advantage
    <img src="/power_frameworks/power_framework_7_contemporary_world.svg" class="h-72 pr-32" alt="Power Framework 7 - Contemporary World"/>
 </div>
 
-- Capital and nations outside the federation undermine its solidarity (not authoritarian, yet 🇪🇺🗳️)
+- Capital (1%) and nations outside federation undermine its solidarity (not authoritarian, yet 🇪🇺🗳️)
 - Consider: An authoritarian EU along with an AfD government in Germany ...
 
 <div id="progress" class="w-16/23"/>
@@ -428,9 +428,9 @@ The end of nationalism
    <img src="/power_frameworks/power_framework_12_federalized_world.svg" class="h-72" alt="Power Framework 12 - Federalized World"/>
 </div>
 
+- Federations as the <u>highest</u> political vehicles of humanity (above is a single point of failure)
 - Devolution of political power at all levels determined by democracies
 - Dissolved borders, dramatically reduced extraction by capital, eventually a more equitable world
-- Federations as the <u>highest</u> political vehicles of humanity (above is a single point of failure)
 
 <div id="progress" class="w-22/23"/>
 
@@ -463,7 +463,7 @@ A few examples
 - Every new democratic federation ...
   - restricts extraction by capital
   - capital is less able to undermine democracies
-  - workers get rights, equity and can act as a unified front
+  - workers get rights, equity and can collectively bargain in workplaces and beyond
 - Federations coordinate to ban harmful chemicals, pesticides and work practices
   - Capital can't offshore production in the face of worker organization
 - More coordinated action against the climate crisis and solidarity with those affected ❤️
